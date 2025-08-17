@@ -1,0 +1,234 @@
+/* Hero Section */
+.hero-section {
+    position: relative;
+    height: 600px;
+    overflow: hidden;
+    margin-top: 10px;
+    text-align: center;
+    margin-left: -10px;
+    margin-right: -10px;
+
+}
+.hero-section > .hero-bkg {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    filter: brightness(30%);
+    
+}
+
+.hero-content {
+    position: relative;
+    color: white;
+    font-family: 'Montserrat';
+    align-items: center;
+    padding-top: 150px;
+}
+
+.hero-content > .paragraph {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: -20px;
+}
+.hero-content > .header {
+    font-size: 30px;
+    font-weight: 700;
+    
+}
+.highlight {
+    color: #00A308;
+    padding: 10px;  
+}
+.hero-content > .paragraph2 {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 25px;
+    margin-top: -10px;
+    
+}
+.button {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+.button1 button {
+    background-color: #00A308;
+    color: white;
+    padding: 20px;
+    border: none;
+    border-radius: 5px;
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 450;
+    margin-right: 10px;
+    
+}
+.button2 button {
+    background-color: #00A308;
+    color: white;
+    padding: 20px;
+    border: none;
+    border-radius: 5px;
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 450; 
+    margin-left: 10px; 
+
+}
+.button1 :hover {
+    background-color: #02410f;
+    transition: background-color 0.5s ease;
+}
+.button2 :hover {
+    background-color: #02410f;
+    transition: background-color 0.5s ease;
+} 
+
+/* Our-Services */
+.services {
+    background: linear-gradient(to left, #00A308, #181818, #00A308);
+    margin: -10px;
+    margin-top: -10px;
+    height: 300px;
+    color: white;
+    font-family: 'Montserrat';
+    align-items: center;
+    padding-top: 80px;
+    text-align: center;
+    line-height: 40px;
+}
+.header-serv {
+    font-size: 12px;
+    padding-top: 10px;
+    letter-spacing: 2px;
+    padding-left: 620px;
+
+}
+.header-serv h3 {
+    border-top: #00A308 solid 2px;
+    width: 138px;
+    padding-top: 10px;
+}
+
+.headerp {
+    padding-left: 60px;
+}
+.button3 button {
+    background-color: #ffffff;
+    color: #00A308;
+    padding: 20px;
+    border: none;
+    border-radius: 5px;
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 450; 
+    margin-left: 10px; 
+
+}
+.button3 :hover {
+    background-color: #00A308;
+    transition: background-color 1s ease;
+    box-shadow: black;
+    color: white;
+} 
+
+/* About Us Section */
+.column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 10px;
+    background-color: #181818;
+    margin: -10px;
+    padding-bottom: 100px;
+}
+.column-image img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+    margin-top: 150px;
+    border-radius: 5px;
+    margin-left: 150px;  
+    border: #00A308 solid 2px;
+    padding: 30px;
+}
+.column-writeup {
+    margin-left: 100px;
+    margin-top: 80px;
+    color: white;
+    font-family: 'Montserrat';
+}
+.column-paragraph {
+    line-height: 25px;
+}
+.button4 button {
+    background-color: #00A308;
+    color: #ffffff;
+    padding: 20px;
+    border: none;
+    border-radius: 5px;
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 450; 
+    margin-top: 20px;
+}
+.button4 :hover {
+    background-color: #02410f;
+    transition: background-color 1s ease;
+    box-shadow: black;
+    color: white;
+} 
+.column-header h3 {
+    border-top: #00A308 solid 2px;
+    width: 68px;
+    padding-top: 10px;
+    font-size: 12px;
+}
+/* Reasons Why */
+.choose-us {
+    background-color: black;
+    margin: -10px;
+    margin-top: -30px;
+    text-align: center; 
+    padding-bottom: 100px;   
+}
+.column-reason {
+    display: grid;
+    grid-template-columns: 10fr 10fr 10fr;
+    align-items: center;
+    padding-left: 110px;
+    display: inline-block;
+    padding-top: 20px;
+}
+.reason {
+    font-family: 'montserrat';
+    font-size: 14px;
+    border: #00A308 solid 2px;
+    display: inline-block;
+    padding: 30px;
+    justify-content: space-between;
+    margin-right: 60px;
+    color: #ffffff;
+}
+.header-up {
+    color: #ffffff;
+    font-family: 'montserrat';
+    padding-top: 50px;
+}
+.header5 h3 {
+    font-size: 12px;
+    border-top: #00A308 solid 2px;
+    width: 110px;
+    padding-top: 10px;
+
+}
+.header5 {
+padding-left: 600px;
+}
+.maps {
+    margin: -10px;
+    margin-bottom: 7px;
+}
